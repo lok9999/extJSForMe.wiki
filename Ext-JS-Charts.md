@@ -71,3 +71,11 @@ yField: 'temperature'
 }
 ]
 });
+
+
+NOTE: For more styling options, we can use theme.
+
+ex: Ext.create('Ext.chart.Chart', {
+       ...
+        theme: 'Green',
+});
